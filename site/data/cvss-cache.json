@@ -1,6 +1,74 @@
 {
   "version": 1,
   "entries": {
+    "CVE-2026-124749": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-99272": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-132998": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-135503": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-135901": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-133845": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": 7.3,
+      "cvss_version": "3.1",
+      "score_source": "secalert@redhat.com"
+    },
+    "CVE-2026-102967": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-107364": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-90458": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": 5.4,
+      "cvss_version": "3.1",
+      "score_source": "cve@mitre.org"
+    },
+    "CVE-2026-85561": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": 5.4,
+      "cvss_version": "3.1",
+      "score_source": "security@open-xchange.com"
+    },
+    "CVE-2026-135508": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": 9.6,
+      "cvss_version": "3.1",
+      "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+    },
+    "CVE-2026-108271": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": null
+    },
+    "CVE-2026-76029": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": 8.8,
+      "cvss_version": "3.1",
+      "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+    },
+    "CVE-2026-129291": {
+      "checked_at": "2026-11-29T14:13:22.641754Z",
+      "score": 8.8,
+      "cvss_version": "4.0",
+      "score_source": "security@php.net"
+    },
     "CVE-2026-124851": {
       "checked_at": "2026-11-28T14:10:05.915472Z",
       "score": null
@@ -151,18 +219,6 @@
       "cvss_version": "3.1",
       "score_source": "secalert@redhat.com"
     },
-    "CVE-2026-124749": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
-    },
-    "CVE-2026-99272": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
-    },
-    "CVE-2026-132998": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
-    },
     "CVE-2025-52565": {
       "checked_at": "2026-11-26T15:10:31.072003Z",
       "score": 8.4,
@@ -175,31 +231,11 @@
       "cvss_version": "3.1",
       "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
     },
-    "CVE-2026-135503": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
-    },
-    "CVE-2026-135901": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
-    },
-    "CVE-2026-133845": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
-    },
-    "CVE-2026-102967": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
-    },
     "CVE-2026-76026": {
       "checked_at": "2026-11-26T15:10:31.072003Z",
       "score": 8.8,
       "cvss_version": "3.1",
       "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-    },
-    "CVE-2026-107364": {
-      "checked_at": "2026-11-26T15:10:31.072003Z",
-      "score": null
     },
     "CVE-2026-123640": {
       "checked_at": "2026-11-26T15:10:31.072003Z",
