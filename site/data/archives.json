@@ -3,6 +3,20 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "The Shift to cgroup v2 in Kubernetes: What You Need to Know",
+      "url": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/",
+      "source": "Kubernetes",
+      "published_at": "2026-10-06T18:00:00Z",
+      "collected_at": "2026-11-10T09:03:41.329866Z",
+      "category": "Conteneurs",
+      "summary_fr": "Kubernetes v1.31 place la gestion des cgroups v1 en mode maintenance, tandis que la prise en charge des cgroups v2 est stable depuis la version v1.25.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "Scaling Kubernetes Workloads with Node Swap",
       "url": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/",
       "source": "Kubernetes",
