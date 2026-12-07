@@ -3,6 +3,20 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Prepare for Windows Update certificate rotation in 2027",
+      "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/prepare-for-windows-update-certificate-rotation-in-2027/ba-p/4562463",
+      "source": "Microsoft · Windows IT Pro",
+      "published_at": "2026-10-08T16:12:27Z",
+      "collected_at": "2026-11-10T14:31:20.648355Z",
+      "category": "Windows",
+      "summary_fr": "Microsoft annonce une rotation des certificats de Windows Update prévue pour mai et juin 2027. Bien que la plupart des appareils reçoivent les solutions via les mises à jour, certaines versions nécessiteront une action des administrateurs.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "The Shift to cgroup v2 in Kubernetes: What You Need to Know",
       "url": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/",
       "source": "Kubernetes",
