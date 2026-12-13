@@ -3,6 +3,20 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp",
+      "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/",
+      "source": "Kubernetes",
+      "published_at": "2026-10-14T18:35:00Z",
+      "collected_at": "2026-11-10T09:03:41.329866Z",
+      "category": "Conteneurs",
+      "summary_fr": "Lorsqu'un job Kubernetes reste suspendu sans pod visible, cela peut être normal dans un cluster géré par Kueue qui détermine l'allocation des ressources. L'outil Headlamp permet de tracer cette admission de charge pour comprendre l'état du job.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "Prepare for Windows Update certificate rotation in 2027",
       "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/prepare-for-windows-update-certificate-rotation-in-2027/ba-p/4562463",
       "source": "Microsoft · Windows IT Pro",
