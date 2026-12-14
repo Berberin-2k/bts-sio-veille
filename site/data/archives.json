@@ -3,6 +3,34 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Remote PC connections in Windows App on Windows is now generally available",
+      "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/remote-pc-connections-in-windows-app-on-windows-is-now-generally/ba-p/4561186",
+      "source": "Microsoft · Windows IT Pro",
+      "published_at": "2026-10-15T20:32:45Z",
+      "collected_at": "2026-11-10T13:27:24.324443Z",
+      "category": "Windows",
+      "summary_fr": "Microsoft annonce la disponibilité générale des connexions de PC à distance via l'application Windows sur Windows. Cette fonctionnalité permet d'accéder à des appareils physiques et virtuels de manière unifiée.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
+      "title": "Coming to Windows 11: An updated Photos experience",
+      "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/coming-to-windows-11-an-updated-photos-experience/ba-p/4564903",
+      "source": "Microsoft · Windows IT Pro",
+      "published_at": "2026-10-15T18:23:27Z",
+      "collected_at": "2026-11-10T13:27:24.324443Z",
+      "category": "Windows",
+      "summary_fr": "Microsoft annonce une mise à jour de l'application Photos sur Windows 11 pour faciliter la gestion des images entre le PC et OneDrive. Cette nouveauté est déployée pour les Windows Insiders avant d'être généralisée.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp",
       "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/",
       "source": "Kubernetes",
