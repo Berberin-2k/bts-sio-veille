@@ -1,6 +1,84 @@
 {
   "version": 1,
   "entries": {
+    "CVE-2026-58577": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 3.7,
+      "cvss_version": "3.1",
+      "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+    },
+    "CVE-2026-132812": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": null
+    },
+    "CVE-2026-90129": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": null
+    },
+    "CVE-2026-146431": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 8.7,
+      "cvss_version": "3.1",
+      "score_source": "cve@mitre.org"
+    },
+    "CVE-2026-99522": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": null
+    },
+    "CVE-2026-59692": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 7.5,
+      "cvss_version": "3.1",
+      "score_source": "secalert@redhat.com"
+    },
+    "CVE-2026-142094": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 7.1,
+      "cvss_version": "4.0",
+      "score_source": "security@openvpn.net"
+    },
+    "CVE-2026-53705": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 7.6,
+      "cvss_version": "3.1",
+      "score_source": "secalert@redhat.com"
+    },
+    "CVE-2026-134918": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 5.3,
+      "cvss_version": "3.1",
+      "score_source": "sep@nlnetlabs.nl"
+    },
+    "CVE-2026-105519": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 8.1,
+      "cvss_version": "3.1",
+      "score_source": "secure@microsoft.com"
+    },
+    "CVE-2026-141770": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 7.5,
+      "cvss_version": "3.1",
+      "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+    },
+    "CVE-2026-101339": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 8.7,
+      "cvss_version": "4.0",
+      "score_source": "sep@nlnetlabs.nl"
+    },
+    "CVE-2026-130655": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 6.9,
+      "cvss_version": "4.0",
+      "score_source": "disclosure@vulncheck.com"
+    },
+    "CVE-2026-120640": {
+      "checked_at": "2026-12-18T11:16:06.618811Z",
+      "score": 6.5,
+      "cvss_version": "3.1",
+      "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+    },
     "CVE-2026-131961": {
       "checked_at": "2026-12-17T11:39:25.544140Z",
       "score": null
@@ -162,10 +240,6 @@
       "score": 6.1,
       "cvss_version": "3.1",
       "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-    },
-    "CVE-2026-58577": {
-      "checked_at": "2026-12-16T01:07:27.578591Z",
-      "score": null
     },
     "CVE-2026-149800": {
       "checked_at": "2026-12-16T01:07:27.578591Z",
@@ -483,10 +557,6 @@
       "cvss_version": "3.1",
       "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
     },
-    "CVE-2026-132812": {
-      "checked_at": "2026-12-11T21:55:57.996428Z",
-      "score": null
-    },
     "CVE-2026-120378": {
       "checked_at": "2026-12-11T21:55:57.996428Z",
       "score": 4.9,
@@ -590,10 +660,6 @@
       "score": 6.1,
       "cvss_version": "3.1",
       "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-    },
-    "CVE-2026-90129": {
-      "checked_at": "2026-12-10T20:51:07.129216Z",
-      "score": null
     },
     "CVE-2026-95691": {
       "checked_at": "2026-12-10T20:51:07.129216Z",

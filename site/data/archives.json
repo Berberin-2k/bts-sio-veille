@@ -3,6 +3,26 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Multiples vulnérabilités dans Roundcube Webmail (19 octobre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1340/",
+      "source": "CERT-FR · Avis",
+      "published_at": "2026-10-19T00:00:00Z",
+      "collected_at": "2026-11-10T09:04:02.509693Z",
+      "category": "Cybersécurité",
+      "summary_fr": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Celles-ci permettent notamment une exécution de code à distance, un SSRF et des injections XSS.",
+      "summary_kind": "ia",
+      "severity": "non_evaluee",
+      "severity_basis": "donnees_insuffisantes",
+      "cvss_score": null,
+      "severity_version": 1,
+      "cve_ids": [],
+      "enrichment_version": 2,
+      "cve_identified_count": 0,
+      "cve_checked_count": 0,
+      "cve_assessed_count": 0,
+      "severity_coverage": "unavailable"
+    },
+    {
       "title": "Remote PC connections in Windows App on Windows is now generally available",
       "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/remote-pc-connections-in-windows-app-on-windows-is-now-generally/ba-p/4561186",
       "source": "Microsoft · Windows IT Pro",
