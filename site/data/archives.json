@@ -3,6 +3,34 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Your Windows release information toolbox",
+      "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/your-windows-release-information-toolbox/ba-p/4566273",
+      "source": "Microsoft · Windows IT Pro",
+      "published_at": "2026-10-20T22:55:28Z",
+      "collected_at": "2026-11-10T08:11:16.780593Z",
+      "category": "Windows",
+      "summary_fr": "Microsoft propose un guide pour cartographier les ressources d'information sur les versions de Windows en 2026. Ce répertoire aide les administrateurs à suivre les mises à jour, les problèmes connus et les actualités techniques.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
+      "title": "Collecting Delivery Optimization logs the easy way",
+      "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/collecting-delivery-optimization-logs-the-easy-way/ba-p/4547884",
+      "source": "Microsoft · Windows IT Pro",
+      "published_at": "2026-10-20T17:55:46Z",
+      "collected_at": "2026-11-10T09:03:41.329866Z",
+      "category": "Windows",
+      "summary_fr": "Microsoft propose des méthodes pour collecter et analyser facilement les journaux de Delivery Optimization afin de résoudre les problèmes de distribution de contenu.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "Task Manager features for visibility into AI workloads",
       "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/task-manager-features-for-visibility-into-ai-workloads/ba-p/4545150",
       "source": "Microsoft · Windows IT Pro",
