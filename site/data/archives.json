@@ -3,6 +3,20 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Security Update on PHP2Shell: Impact for Docker Customers",
+      "url": "https://www.docker.com/blog/security-update-on-php2shell-impact-for-docker-customers/",
+      "source": "Docker",
+      "published_at": "2026-10-22T17:22:47Z",
+      "collected_at": "2026-11-10T09:03:41.329866Z",
+      "category": "Conteneurs",
+      "summary_fr": "Docker suit deux vulnérabilités critiques dans PHP, CVE-2026-109618 et CVE-2026-109619, connues sous le nom de PHP2Shell.",
+      "summary_kind": "ia",
+      "severity": "non_evaluee",
+      "severity_basis": "donnees_insuffisantes",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "ActiveState Partners with Docker to Secure the Open Source in Enterprise Containers",
       "url": "https://www.docker.com/blog/docker-activestate-partnership/",
       "source": "Docker",
