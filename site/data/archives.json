@@ -3,6 +3,34 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Bringing post-quantum cryptography to geographically fenced key management",
+      "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager/",
+      "source": "Cloudflare",
+      "published_at": "2026-10-23T18:06:56Z",
+      "collected_at": "2026-11-10T09:03:41.329866Z",
+      "category": "Cloud",
+      "summary_fr": "Cloudflare lance le GeoKey Manager post-quantique pour protéger les clés de déchiffrement géographiquement restreintes contre les attaques futures.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
+      "title": "PHP2Shell and eMudhra Patched",
+      "url": "https://www.docker.com/blog/php2shell-and-emudhra-patched/",
+      "source": "Docker",
+      "published_at": "2026-10-23T13:08:08Z",
+      "collected_at": "2026-11-10T08:11:16.780593Z",
+      "category": "Cybersécurité",
+      "summary_fr": "Docker a rapidement corrigé une image PHP compromise suite à la découverte de PHP2Shell et a mis à jour son catalogue de certificats eMudhra.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "Security Update on PHP2Shell: Impact for Docker Customers",
       "url": "https://www.docker.com/blog/security-update-on-php2shell-impact-for-docker-customers/",
       "source": "Docker",
