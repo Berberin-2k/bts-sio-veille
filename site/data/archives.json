@@ -3,6 +3,20 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Announcing the Workload Conformance Working Group",
+      "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
+      "source": "Kubernetes",
+      "published_at": "2026-10-27T04:30:00Z",
+      "collected_at": "2026-11-10T08:11:16.780593Z",
+      "category": "Conteneurs",
+      "summary_fr": "La communauté Kubernetes annonce la création d'un groupe de travail sur la conformité des charges de travail. Celui-ci vise à définir un standard partagé pour le comportement des applications à l'exécution.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "Bringing post-quantum cryptography to geographically fenced key management",
       "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager/",
       "source": "Cloudflare",
