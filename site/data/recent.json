@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-26T11:38:58.259528Z",
-  "last_successful_sync": "2026-12-26T11:38:58.259528Z",
+  "generated_at": "2026-12-27T11:45:44.047565Z",
+  "last_successful_sync": "2026-12-27T11:45:44.047565Z",
   "sources_checked": 8,
   "sources_total": 8,
   "source_errors": [],
@@ -10,8 +10,8 @@
   "ai_http_errors": [],
   "ai_key_configured": true,
   "new_articles": 0,
-  "recent_count": 326,
-  "archive_count": 31,
+  "recent_count": 325,
+  "archive_count": 32,
   "recent_days": 60,
   "archive_days": 365,
   "max_stored": 1000,
@@ -39,9 +39,9 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00656.html",
       "enrichment_version": 2,
       "cve_identified_count": 4,
-      "cve_checked_count": 3,
-      "cve_assessed_count": 3,
-      "severity_coverage": "partial",
+      "cve_checked_count": 4,
+      "cve_assessed_count": 4,
+      "severity_coverage": "complete",
       "cvss_version": "3.1",
       "severity_cve": "CVE-2026-155440",
       "severity_source": "cve@mitre.org",
@@ -239,8 +239,8 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00652.html",
       "enrichment_version": 2,
       "cve_identified_count": 18,
-      "cve_checked_count": 5,
-      "cve_assessed_count": 5,
+      "cve_checked_count": 6,
+      "cve_assessed_count": 6,
       "severity_coverage": "partial",
       "cvss_version": "4.0",
       "severity_cve": "CVE-2026-151261",
@@ -398,8 +398,8 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00648.html",
       "enrichment_version": 2,
       "cve_identified_count": 6,
-      "cve_checked_count": 2,
-      "cve_assessed_count": 2,
+      "cve_checked_count": 3,
+      "cve_assessed_count": 3,
       "severity_coverage": "partial",
       "cvss_version": "3.1",
       "severity_cve": "CVE-2026-92693",
@@ -482,8 +482,8 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00647.html",
       "enrichment_version": 2,
       "cve_identified_count": 56,
-      "cve_checked_count": 2,
-      "cve_assessed_count": 2,
+      "cve_checked_count": 3,
+      "cve_assessed_count": 3,
       "severity_coverage": "partial",
       "cvss_version": "4.0",
       "severity_cve": "CVE-2026-149601",
@@ -536,8 +536,8 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00646.html",
       "enrichment_version": 2,
       "cve_identified_count": 26,
-      "cve_checked_count": 6,
-      "cve_assessed_count": 6,
+      "cve_checked_count": 7,
+      "cve_assessed_count": 7,
       "severity_coverage": "partial",
       "cvss_version": "3.1",
       "severity_cve": "CVE-2026-121035",
@@ -721,8 +721,8 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00643.html",
       "enrichment_version": 2,
       "cve_identified_count": 15,
-      "cve_checked_count": 8,
-      "cve_assessed_count": 8,
+      "cve_checked_count": 9,
+      "cve_assessed_count": 9,
       "severity_coverage": "partial",
       "cvss_version": "4.0",
       "severity_cve": "CVE-2026-128988",
@@ -1099,9 +1099,9 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00636.html",
       "enrichment_version": 2,
       "cve_identified_count": 14,
-      "cve_checked_count": 13,
-      "cve_assessed_count": 13,
-      "severity_coverage": "partial",
+      "cve_checked_count": 14,
+      "cve_assessed_count": 14,
+      "severity_coverage": "complete",
       "cvss_version": "3.1",
       "severity_cve": "CVE-2026-119777",
       "severity_source": "secalert@redhat.com",
@@ -1227,8 +1227,8 @@
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00632.html",
       "enrichment_version": 2,
       "cve_identified_count": 16,
-      "cve_checked_count": 14,
-      "cve_assessed_count": 14,
+      "cve_checked_count": 15,
+      "cve_assessed_count": 15,
       "severity_coverage": "partial",
       "cvss_version": "3.0",
       "severity_cve": "CVE-2026-111183",
@@ -1303,7 +1303,7 @@
       "severity_cve": "CVE-2026-129515",
       "severity_source": "sep@nlnetlabs.nl",
       "severity_source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129515",
-      "severity_checked_at": "2026-12-12T20:42:54.114421Z"
+      "severity_checked_at": "2026-12-27T11:45:44.047718Z"
     },
     {
       "title": "VBScript deprecation: Frequently asked questions",
@@ -1814,7 +1814,7 @@
       "severity_cve": "CVE-2026-141685",
       "severity_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
       "severity_source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141685",
-      "severity_checked_at": "2026-12-12T20:42:54.114421Z"
+      "severity_checked_at": "2026-12-27T11:45:44.047718Z"
     },
     {
       "title": "DSA-6704-1 nsd - security update",
@@ -1897,7 +1897,7 @@
       "cvss_score": null,
       "severity_version": 1,
       "cve_ids": [],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00625.html",
       "enrichment_version": 2,
       "cve_identified_count": 0,
@@ -3007,7 +3007,7 @@
       "cve_ids": [
         "CVE-2025-53399"
       ],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00605.html",
       "enrichment_version": 2,
       "cve_identified_count": 1,
@@ -3980,7 +3980,7 @@
       "cve_ids": [
         "CVE-2026-134401"
       ],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00589.html",
       "enrichment_version": 2,
       "cve_identified_count": 1,
@@ -4009,7 +4009,7 @@
       "cve_ids": [
         "CVE-2026-127178"
       ],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00588.html",
       "enrichment_version": 2,
       "cve_identified_count": 1,
@@ -4591,7 +4591,7 @@
       "cvss_score": null,
       "severity_version": 1,
       "cve_ids": [],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00582.html",
       "enrichment_version": 2,
       "cve_identified_count": 0,
@@ -4613,7 +4613,7 @@
       "cvss_score": null,
       "severity_version": 1,
       "cve_ids": [],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00581.html",
       "enrichment_version": 2,
       "cve_identified_count": 0,
@@ -5562,7 +5562,7 @@
       "cve_ids": [
         "CVE-2026-129975"
       ],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00568.html",
       "enrichment_version": 2,
       "cve_identified_count": 1,
@@ -5589,7 +5589,7 @@
       "cvss_score": null,
       "severity_version": 1,
       "cve_ids": [],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00567.html",
       "enrichment_version": 2,
       "cve_identified_count": 0,
@@ -5613,7 +5613,7 @@
       "cve_ids": [
         "CVE-2026-132825"
       ],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00566.html",
       "enrichment_version": 2,
       "cve_identified_count": 1,
@@ -5804,7 +5804,7 @@
       "cve_ids": [
         "CVE-2026-124749"
       ],
-      "notice_checked_at": "2026-12-20T10:47:20.275011Z",
+      "notice_checked_at": "2026-12-27T11:45:44.047718Z",
       "notice_url": "https://lists.debian.org/debian-security-announce/2026/msg00565.html",
       "enrichment_version": 2,
       "cve_identified_count": 1,
@@ -8364,28 +8364,14 @@
       "severity_basis": "actualite",
       "cvss_score": null,
       "severity_version": 1
-    },
-    {
-      "title": "What took the Internet offline in Q3 2026",
-      "url": "https://blog.cloudflare.com/q3-2026-internet-disruption-summary/",
-      "source": "Cloudflare",
-      "published_at": "2026-10-27T13:00:00Z",
-      "collected_at": "2026-11-10T08:11:16.780593Z",
-      "category": "Réseaux",
-      "summary_fr": "Cloudflare examine les perturbations mondiales d'Internet observées au troisième trimestre 2026. Cette analyse étudie l'impact des pannes de courant, des catastrophes naturelles et des coupures gouvernementales sur la connectivité.",
-      "summary_kind": "ia",
-      "severity": "information",
-      "severity_basis": "actualite",
-      "cvss_score": null,
-      "severity_version": 1
     }
   ],
   "enrichment": {
-    "notice_requests": 4,
+    "notice_requests": 10,
     "nvd_requests": 14,
     "enrichment_errors": 0,
     "cvss_verified_articles": 89,
-    "enrichment_pending_articles": 38,
-    "cve_cache_records": 538
+    "enrichment_pending_articles": 36,
+    "cve_cache_records": 546
   }
 }
