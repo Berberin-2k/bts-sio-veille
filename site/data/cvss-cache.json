@@ -1,6 +1,82 @@
 {
   "version": 1,
   "entries": {
+    "CVE-2026-120375": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": null
+    },
+    "CVE-2026-99522": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": null
+    },
+    "CVE-2026-129498": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": null
+    },
+    "CVE-2026-132500": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": null
+    },
+    "CVE-2026-18298": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 7.8,
+      "cvss_version": "3.0",
+      "score_source": "zdi-disclosures@trendmicro.com"
+    },
+    "CVE-2026-119729": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 6.5,
+      "cvss_version": "3.1",
+      "score_source": "secalert@redhat.com"
+    },
+    "CVE-2026-84471": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 7.2,
+      "cvss_version": "4.0",
+      "score_source": "security@openvpn.net"
+    },
+    "CVE-2026-101608": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 6.5,
+      "cvss_version": "3.1",
+      "score_source": "secalert_us@oracle.com"
+    },
+    "CVE-2026-149590": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 7.8,
+      "cvss_version": "3.1",
+      "score_source": "secalert@redhat.com"
+    },
+    "CVE-2026-151279": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 4.8,
+      "cvss_version": "4.0",
+      "score_source": "c4f26cc8-17ff-4c99-b5e2-38fc1793eacc"
+    },
+    "CVE-2026-92698": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 8.2,
+      "cvss_version": "3.1",
+      "score_source": "security-advisories@github.com"
+    },
+    "CVE-2026-149604": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 8.2,
+      "cvss_version": "4.0",
+      "score_source": "b5aa5c7f-767d-4597-9c64-3ac08b8711c6"
+    },
+    "CVE-2026-147895": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 8.8,
+      "cvss_version": "3.1",
+      "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+    },
+    "CVE-2026-151056": {
+      "checked_at": "2026-12-29T13:29:49.611635Z",
+      "score": 6.9,
+      "cvss_version": "4.0",
+      "score_source": "security@php.net"
+    },
     "CVE-2026-129497": {
       "checked_at": "2026-12-28T14:12:25.291806Z",
       "score": null
@@ -78,22 +154,6 @@
       "score": 6.9,
       "cvss_version": "4.0",
       "score_source": "security@php.net"
-    },
-    "CVE-2026-120375": {
-      "checked_at": "2026-12-27T11:45:44.047718Z",
-      "score": null
-    },
-    "CVE-2026-99522": {
-      "checked_at": "2026-12-27T11:45:44.047718Z",
-      "score": null
-    },
-    "CVE-2026-129498": {
-      "checked_at": "2026-12-27T11:45:44.047718Z",
-      "score": null
-    },
-    "CVE-2026-132500": {
-      "checked_at": "2026-12-27T11:45:44.047718Z",
-      "score": null
     },
     "CVE-2026-129515": {
       "checked_at": "2026-12-27T11:45:44.047718Z",
@@ -968,24 +1028,6 @@
       "score": 9.8,
       "cvss_version": "3.1",
       "score_source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-    },
-    "CVE-2026-18298": {
-      "checked_at": "2026-12-14T22:31:13.958823Z",
-      "score": 7.8,
-      "cvss_version": "3.0",
-      "score_source": "zdi-disclosures@trendmicro.com"
-    },
-    "CVE-2026-119729": {
-      "checked_at": "2026-12-14T22:31:13.958823Z",
-      "score": 6.5,
-      "cvss_version": "3.1",
-      "score_source": "secalert@redhat.com"
-    },
-    "CVE-2026-84471": {
-      "checked_at": "2026-12-14T22:31:13.958823Z",
-      "score": 7.2,
-      "cvss_version": "4.0",
-      "score_source": "security@openvpn.net"
     },
     "CVE-2026-133572": {
       "checked_at": "2026-12-14T22:31:13.958823Z",
