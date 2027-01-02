@@ -3,6 +3,48 @@
   "retention_days": 365,
   "articles": [
     {
+      "title": "Where should your code live in a Docker Sandbox?",
+      "url": "https://www.docker.com/blog/docker-sandbox-code-checkout-workflows/",
+      "source": "Docker",
+      "published_at": "2026-11-02T14:00:00Z",
+      "collected_at": "2026-11-10T07:53:10.844657Z",
+      "category": "Conteneurs",
+      "summary_fr": "Docker Sandboxes propose trois méthodes pour organiser le code d'un agent : les montages partagés, les worktrees Git et le mode clone. Cet article aide à choisir la solution la plus adaptée.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
+      "title": "The Ecosystem is the Answer: Docker, the Blueprint Alliance, and the Importance of Collaboration in the Agentic Era",
+      "url": "https://www.docker.com/blog/docker-blueprint-alliance-agent-baseline/",
+      "source": "Docker",
+      "published_at": "2026-11-02T14:00:00Z",
+      "collected_at": "2026-11-09T15:00:30.975222Z",
+      "category": "Conteneurs",
+      "summary_fr": "Docker a rejoint en tant que membre fondateur la Blueprint Alliance, une initiative de douze entreprises visant à créer une architecture de référence pour sécuriser les agents d'intelligence artificielle.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
+      "title": "How we halved DNS build delay and cut memory use by 85%",
+      "url": "https://blog.cloudflare.com/dns-targeted-zone-builds/",
+      "source": "Cloudflare",
+      "published_at": "2026-11-02T14:00:00Z",
+      "collected_at": "2026-11-10T07:53:10.844657Z",
+      "category": "Réseaux",
+      "summary_fr": "Cloudflare a développé un planificateur pour optimiser la reconstruction des zones DNS en ciblant uniquement les modifications nécessaires.",
+      "summary_kind": "ia",
+      "severity": "information",
+      "severity_basis": "actualite",
+      "cvss_score": null,
+      "severity_version": 1
+    },
+    {
       "title": "Coding Agent Horror Stories: The CVE That Did Not Exist",
       "url": "https://www.docker.com/blog/coding-agent-horror-stories-the-cve-that-did-not-exist/",
       "source": "Docker",
